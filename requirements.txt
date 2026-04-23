@@ -1,0 +1,6 @@
+pydantic
+numpy
+Pillow
+tritonclient[grpc]
+opencv
+kafka-python

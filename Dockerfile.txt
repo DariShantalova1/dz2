@@ -1,0 +1,18 @@
+FROM python:3.9-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y gcc python3-dev libc-dev
+
+RUN pip install kafka-python
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+RUN mkdir -p /app/images
+
+COPY consumer.py .
+COPY producer.py .
+COPY upload.py .
+
+CMD ["python", "consumer.py"]

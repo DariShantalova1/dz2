@@ -1,0 +1,27 @@
+{
+    "data_id": "123e4567-e89b-12d3-a456-426614174000",
+    "predictions": [
+      {
+        "class_id": 0,
+        "class_name": "eyes_open",
+        "confidence": 0.95,
+        "state": "eyes_open"
+      },
+      {
+        "class_id": 1,
+        "class_name": "eyes_closed",
+        "confidence": 0.05,
+        "state": "eyes_closed"
+      }
+    ],
+    "top_prediction": {
+      "class_id": 0,
+      "class_name": "eyes_open",
+      "confidence": 0.95,
+      "state": "eyes_open"
+    },
+    "detected_state": "eyes_open",
+    "confidence": 0.95,
+    "processed_at": 1734201234.567,
+    "alert_required": false
+  }
